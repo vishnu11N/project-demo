@@ -1,0 +1,60 @@
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 3px 5px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 0;
+  transition: all 0.3s ease;
+}
+
+.primary {
+  padding: 6px 15px;
+  background-color: rgb(13, 134, 168);
+  color: white;
+}
+
+.secondary {
+  padding: 6px 15px;
+  background-color: orange;
+  color: white;
+}
+
+.tertiary {
+  padding: 4px 14px;
+  background-color: none;
+  color: gray;
+  border: 2px solid gray;
+}
+
+.primary-outline {
+  padding: 4px 14px;
+  color: rgb(13, 126, 157);
+  border: 2px solid rgb(18, 169, 211);
+}
+
+.secondary-outline {
+  padding: 4px 14px;
+  color: rgb(254, 96, 39);
+  border: 2px solid rgb(254, 96, 39);
+}
+
+.disabled-btn {
+  background-color: lightgray;
+  color: gray;
+  border: 2px solid gray;
+  padding: 4px 14px;
+  cursor: not-allowed;
+}
+
+@media (max-width: 472px) {
+  .btn {
+    width: 100%;
+  }
+}

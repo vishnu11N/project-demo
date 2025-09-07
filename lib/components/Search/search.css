@@ -1,0 +1,38 @@
+.search-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  overflow: hidden;
+  max-width: 300px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #aaa;
+  font-style: italic;
+}
+
+.search-button {
+  background-color: #1e5d77;
+  border: none;
+  color: white;
+  padding: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20%;
+}
+
+.search-button:hover {
+  background-color: #154958;
+}
+
+.search-icon {
+  font-size: 16px;
+}

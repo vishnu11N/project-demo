@@ -1,0 +1,56 @@
+.date-input-container {
+  display: flex;
+  position: relative;
+  gap: 10px;
+}
+
+.date-label {
+  padding-top: 10px;
+}
+
+.input-error {
+  display: flex;
+  flex-direction: column;
+}
+
+.date-input {
+  padding: 10px;
+  margin-top: 0;
+  border: 1px solid #ccc;
+  color: darkgray;
+  cursor: pointer;
+  min-width: 100px;
+}
+
+.error-message {
+  color: red;
+  font-size: 15px;
+}
+
+/* Tablet version */
+@media (max-width: 768px) {
+  .date-input-container {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .date-input {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+  }
+}
+
+/* Mobile version */
+@media (max-width: 480px) {
+  .date-input-container {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+  }
+  .date-input {
+    width: 100%;
+    padding: 14px;
+    font-size: 0.875rem;
+  }
+}

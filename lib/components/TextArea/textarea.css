@@ -1,0 +1,29 @@
+.textarea-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+
+.textarea-label {
+  font-size: 16px;
+}
+
+.text-area-input {
+  width: 215px;
+  padding: 9px;
+  border: 1px solid #ccc;
+}
+
+@media (max-width: 796px) {
+  .textarea-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+  }
+  .text-area-input {
+    width: 100%;
+    padding: 14px;
+    font-size: 0.875rem;
+  }
+}
